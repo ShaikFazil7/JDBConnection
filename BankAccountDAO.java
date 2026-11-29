@@ -98,6 +98,9 @@ public class BankAccountDAO {
 
                 System.out.println("Account not found!");
             }
+
+        
+
         } catch (Exception e) {
 
             e.printStackTrace();
@@ -133,9 +136,10 @@ public class BankAccountDAO {
                 System.out.println("Account not found or insufficient balance!");
             }
 
+    
         } catch (Exception e) {
 
-           System.out.println("ERROR!!!!!");
+            e.printStackTrace();
         }
     }
 }
