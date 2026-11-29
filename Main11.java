@@ -4,9 +4,9 @@ public class Main11 {
 
     public static void main(String[] args) {
 
-        StudentDAO1 dao = new StudentDAO1();
+        StudentDAO dao = new StudentDAO();
 
-        ArrayList<Students1> list = dao.getAllStudents();
+        ArrayList<Student> list = dao.getAllStudents();
 
         dao.displayStudents(list);
 
@@ -18,7 +18,7 @@ public class Main11 {
 
         dao.displayStudents(list);
 
-        Students1 s6 = new Students1(
+        Student s6 = new Student(
             106, "Vijay", "Computer Science", 21, 87.5
         );
 

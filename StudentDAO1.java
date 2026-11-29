@@ -6,9 +6,9 @@ import java.util.ArrayList;
 public class StudentDAO1 {
 
     // SELECT - Retrieve all students into ArrayList
-    public ArrayList<Students1> getAllStudents() {
+    public ArrayList<Student> getAllStudents() {
 
-        ArrayList<Students1> list = new ArrayList<>();
+        ArrayList<Student> list = new ArrayList<>();
 
         String query = "SELECT * FROM students3";
 
@@ -41,7 +41,7 @@ public class StudentDAO1 {
         return list;
     }
 
-    public void insertStudent(Students1 s, ArrayList<Students1> list) {
+    public void insertStudent(Student s, ArrayList<Student> list) {
 
         String query =
             "INSERT INTO students3 VALUES (?, ?, ?, ?, ?)";
@@ -73,11 +73,11 @@ public class StudentDAO1 {
         }
     }
 
-    public void searchStudent(int studentId, ArrayList<Students1> list) {
+    public void searchStudent(int studentId, ArrayList<Student> list) {
 
         boolean found = false;
 
-        for (Students1 s : list) {
+        for (Student s : list) {
 
             if (s.getStudentId() == studentId) {
 
@@ -97,13 +97,13 @@ public class StudentDAO1 {
     }
 
     public void displayDepartment(String department,
-                                  ArrayList<Students1> list) {
+                                  ArrayList<Student> list) {
 
         boolean found = false;
 
         System.out.println("\n----- " + department + " Department -----");
 
-        for (Students1 s : list) {
+        for (Student s : list) {
 
             if (s.getDepartment().equalsIgnoreCase(department)) {
 
@@ -121,7 +121,7 @@ public class StudentDAO1 {
     }
 
     public void updateMarks(int studentId, double marks,
-                            ArrayList<Students1> list) {
+                            ArrayList<Student> list) {
 
         String query =
             "UPDATE students3 SET marks = ? WHERE student_id = ?";
@@ -139,7 +139,7 @@ public class StudentDAO1 {
 
             if (rows > 0) {
 
-                for (Students1 s : list) {
+                for (Student s : list) {
 
                     if (s.getStudentId() == studentId) {
 
@@ -160,7 +160,7 @@ public class StudentDAO1 {
         }
     }
 
-    public void deleteStudent(int studentId, ArrayList<Students1> list) {
+    public void deleteStudent(int studentId, ArrayList<Student> list) {
 
         String query =
             "DELETE FROM students3 WHERE student_id = ?";
@@ -192,7 +192,7 @@ public class StudentDAO1 {
         }
     }
 
-    public void displayStudents(ArrayList<Students1> list) {
+    public void displayStudents(ArrayList<Student> list) {
 
         System.out.println("\n----- All Student Details -----");
 
@@ -202,14 +202,14 @@ public class StudentDAO1 {
             return;
         }
 
-        for (Students1 s : list) {
+        for (Student s : list) {
 
             s.displayDetails();
 
         }
     }
 
-    public void displayTotalStudents(ArrayList<Students1> list) {
+    public void displayTotalStudents(ArrayList<Student> list) {
         System.out.println(
             "\nTotal Number of Students: " + list.size()
         );
