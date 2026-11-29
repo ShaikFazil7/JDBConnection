@@ -5,10 +5,10 @@ public class OrderManagement {
 
     public static void main(String[] args) {
 
-        LinkedHashMap<Integer, Order2> orderMap =
+        LinkedHashMap<Integer, Order> orderMap =
             new LinkedHashMap<>();
 
-        LinkedList<Order2> pendingOrders =
+        LinkedList<Order> pendingOrders =
             new LinkedList<>();
 
         String url = "jdbc:mysql://localhost:3306/order_db";
@@ -55,19 +55,19 @@ public class OrderManagement {
                 "ID\tCustomer\tProduct\tAmount\tStatus"
             );
 
-            for (Order2 o : orderMap.values()) {
+            for (Order o : orderMap.values()) {
                 o.display();
             }
 
             System.out.println("\n--- Pending Orders ---");
 
-            for (Order2 o : pendingOrders) {
+            for (Order o : pendingOrders) {
                 o.display();
             }
 
             if (!pendingOrders.isEmpty()) {
 
-                Order2 processedOrder = pendingOrders.removeFirst();
+                Order processedOrder = pendingOrders.removeFirst();
 
                 System.out.println(
                     "\n--- Processing First Pending Order ---"
@@ -120,7 +120,7 @@ public class OrderManagement {
                 "ID\tCustomer\tProduct\tAmount\tStatus"
             );
 
-            for (Order2 o : orderMap.values()) {
+            for (Order o : orderMap.values()) {
                 o.display();
             }
 
@@ -132,14 +132,14 @@ public class OrderManagement {
 
             } else {
 
-                for (Order2 o : pendingOrders) {
+                for (Order o : pendingOrders) {
                     o.display();
                 }
             }
 
         } catch (Exception e) {
 
-            System.out.println("ERROR: " + e.getMessage());
+            System.out.println("ERROR!!!!!");
         }
     }
 }
