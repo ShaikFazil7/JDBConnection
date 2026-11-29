@@ -6,7 +6,7 @@ public class LibraryManagement {
     public static void main(String[] args) {
 
         // Create ArrayList and HashSet
-        ArrayList<Book1> bookList = new ArrayList<>();
+        ArrayList<Book> bookList = new ArrayList<>();
 
         HashSet<String> authorSet = new HashSet<>();
 
@@ -51,7 +51,7 @@ public class LibraryManagement {
                 "ID\tBook Name\tAuthor\tCategory\tCopies"
             );
 
-            for (Book1 b : bookList) {
+            for (Book b : bookList) {
                 b.display();
             }
 
@@ -67,7 +67,7 @@ public class LibraryManagement {
 
             boolean found = false;
 
-            for (Book1 b : bookList) {
+            for (Book b : bookList) {
 
                 if (b.getBookId() == searchId) {
 
@@ -87,7 +87,7 @@ public class LibraryManagement {
                 "\n--- Books in " + searchCategory + " Category ---"
             );
 
-            for (Book1 b : bookList) {
+            for (Book b : bookList) {
 
                 if (b.getCategory().equalsIgnoreCase(searchCategory)) {
 
@@ -115,7 +115,7 @@ public class LibraryManagement {
                     "\nBook Copies Updated Successfully!"
                 );
 
-                for (Book1 b : bookList) {
+                for (Book b : bookList) {
 
                     if (b.getBookId() == updateId) {
 
@@ -155,7 +155,7 @@ public class LibraryManagement {
                     "\nNew Book Inserted Successfully!"
                 );
 
-                Book1 newBook = new Book1(newId, newName, newAuthor, newCategory, newAvailableCopies);
+                Book newBook = new Book( newId, newName,newAuthor,newCategory, newAvailableCopies );
 
                 bookList.add(newBook);
 
@@ -195,7 +195,7 @@ public class LibraryManagement {
                 "ID\tBook Name\tAuthor\tCategory\tCopies"
             );
 
-            for (Book1 b : bookList) {
+            for (Book b : bookList) {
                 b.display();
             }
 
