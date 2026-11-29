@@ -1,61 +1,62 @@
-import java.sql.Connection;
-import java.sql.DriverManager;
-import java.sql.PreparedStatement;
-import java.util.Scanner;
-
 public class Student {
-    public static void main(String[] args) {
+    private  int student_id;
+    private String student_name;
+    private int age;
+    private String department;
+    private String city;
+    public Student(int student_id,String student_name,int age,String department,String city)
+    {
+        this.student_id=student_id;
+        this.student_name=student_name;
+        this.age=age;
+        this.department=department;
+        this.city=city;
+    }
 
-        Scanner sc = new Scanner(System.in);
-        
-        String url = "jdbc:mysql://localhost:3306/College";
+    public int getStudentId()
+    {
+        return student_id;
+    }
 
-        String username = "root";
+    public void setStudentId(int student_id)
 
-        String password = "root";
+    {
+        this.student_id=student_id;
+    }
 
-       try {
-           
-         Connection con = DriverManager.getConnection(url,username,password);
-         System.out.println("Connected Successfully !");
-
-         String query = "Insert into students1 values(?,?,?,?,?)";
-
-         PreparedStatement ps = con.prepareStatement(query);
-
-             
-         System.out.println("Enter student ID :");
-         int student_id = sc.nextInt();
-         sc.nextLine();
-
-         System.out.println("Enter student Name : ");
-         String student_name = sc.nextLine();
-
-         System.out.println("Enter your age :");
-         int age =  sc.nextInt();
-         sc.nextLine();
-
-         System.out.println("Enter your department : ");
-         String department = sc.nextLine();
-
-         System.out.println("Enter your EMAIL : ");
-         String email = sc.nextLine();
-
-         System.out.println("Inserted Successfully !!!");
-
-         ps.setInt(1, student_id);
-         ps.setString(2, student_name);
-         ps.setInt(3, age);
-         ps.setString(4, department);
-         ps.setString(5, email);
-
-         ps.executeUpdate();
-
+    public String getStudentName()
+    {
+        return student_name;
+    }
+    public void setStudentName(String student_name)
+    {
+        this.student_name=student_name;
+    }
+    public int getAge()
+    {
+        return age;
+    }
+    public void setAge(int age)
     
-       }
-        catch (Exception e) {
-
-            System.out.println("Error !!!!!!!! ");
-       }
+    {
+        this.age=age;
+    }
+    public String getDepartment()
+    {
+        return department;
+    }
+    public void setDepartment(String department)
+    
+    {
+        this.department=department;
+    }
+    public String getCity()
+    {
+        return city;
+    }
+    public void setCity(String city)
+    
+    {
+        this.city=city;
     }
 }
