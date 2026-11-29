@@ -5,7 +5,7 @@ public class ProductManagement {
 
     public static void main(String[] args) {
 
-        ArrayList<Product3> productList = new ArrayList<>();
+        ArrayList<Product> productList = new ArrayList<>();
 
         HashMap<Integer, Double> priceMap = new HashMap<>();
 
@@ -45,7 +45,7 @@ public class ProductManagement {
 
             System.out.println("ID\tName\t\tPrice\tStock");
 
-            for (Product3 p : productList) {
+            for (Product p : productList) {
                 p.display();
             }
 
@@ -69,7 +69,7 @@ public class ProductManagement {
 
             System.out.println("\n--- Products Above ₹5000 ---");
 
-            for (Product3 p : productList) {
+            for (Product p : productList) {
 
                 if (p.getPrice() > 5000) {
                     p.display();
@@ -93,7 +93,7 @@ public class ProductManagement {
 
                 System.out.println("\nProduct Price Updated Successfully!");
 
-                for (Product3 p : productList) {
+                for (Product p : productList) {
 
                     if (p.getProductId() == updateId) {
 
@@ -112,7 +112,7 @@ public class ProductManagement {
 
             System.out.println("ID\tName\t\tPrice\tStock");
 
-            for (Product3 p : productList) {
+            for (Product p : productList) {
                 p.display();
             }
         } catch (Exception e) {
