@@ -21,6 +21,13 @@ public class Product {
         this.price = price;
     }
 
+    public Product(int productId, String productName, double price, int stockQuantity) {
+        this.productId = productId;
+        this.productName = productName;
+        this.price = price;
+        this.stockQuantity = stockQuantity;
+    }
+
 
     public int getProductId() {
         return productId;
@@ -60,5 +67,10 @@ public class Product {
 
     public void setStockQuantity(int stockQuantity) {
         this.stockQuantity = stockQuantity;
+    }
+
+    public void display() {
+        System.out.println(productId + "\t" + productName + "\t\t"
+            + price + "\t" + stockQuantity);
     }
 }

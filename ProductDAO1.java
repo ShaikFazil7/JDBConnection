@@ -13,7 +13,7 @@ public class ProductDAO1 {
 
         try {
 
-            Connection con = DBConnection13.getConnection();
+            Connection con = DBConnection.getConnection();
 
             PreparedStatement ps = con.prepareStatement(query);
 

@@ -4,7 +4,7 @@ public class Main13 {
 
     public static void main(String[] args) {
 
-        ProductDAO1 dao = new ProductDAO1();
+        ProductDAO dao = new ProductDAO();
 
         HashSet<String> categories = dao.getAllCategories();
 
