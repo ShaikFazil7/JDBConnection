@@ -15,6 +15,12 @@ public class Product {
         this.stockQuantity = stockQuantity;
     }
 
+    public Product(int productId, String productName, double price) {
+        this.productId = productId;
+        this.productName = productName;
+        this.price = price;
+    }
+
 
     public int getProductId() {
         return productId;
